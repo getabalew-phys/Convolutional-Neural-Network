@@ -6,7 +6,7 @@ I built this CNN in NumPy to get a better understanding of how the main parts of
 
 The implementation is in `CNN_2NN.py`. It has:
 
-1. A convolutional layer with ten learnable (3\times3) filters and ReLU activation.
+1. A convolutional layer with ten learnable parameters (3x3 + 1) filters and ReLU activation.
 2. A fully connected hidden layer with 30 neurons and ReLU activation.
 3. An output layer with ten units and softmax probabilities for the digit classes.
 
